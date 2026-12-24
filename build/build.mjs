@@ -86,7 +86,8 @@ for (const [k, t] of Object.entries(themes)) {
     text('body', 'I build products, MCP servers', 56, 282, 32, t.fg) +
     text('body', 'and self-hosted tools.', 56, 326, 32, t.fg) +
     terminal(692, 52, 526, 304, 21), typing))
-  save(`banner-mobile-${k}`, svg(720, 780, label,
+  // One mobile version: GitHub breaks media queries that mix width and theme.
+  if (k === 'dark') save('banner-mobile-dark', svg(720, 780, label,
     block(2, 2, 704, 764, t.bg, t.fg, t.shadow) +
     text('mono', 'FULL STACK DEVELOPER', 46, 92, 28, t.muted, { track: 2 }) +
     name(42, 194, 92, t.fg) +
@@ -133,7 +134,7 @@ for (const [k, t] of Object.entries(themes)) {
     text('body', 'For small shops, in Apple Wallet and Google Wallet.', 56, 310, 25, INK) +
     text('body', 'Works with Claude, ChatGPT and Microsoft 365 Copilot.', 56, 348, 25, INK) +
     button(56, 386, 26) + pass(770, 92, -4), pop))
-  save(`tapbits-mobile-${k}`, svg(720, 960, tl,
+  if (k === 'light') save('tapbits-mobile-light', svg(720, 960, tl,
     block(2, 2, 704, 944, YELLOW, INK, sh) + waves(36, 40, 1.6, INK) + text('head', 'TapBits', 126, 101, 62, INK, { track: -1.5 }) +
     text('head', 'The loyalty card that', 46, 202, 60, INK, { track: -1.5 }) +
     text('head', 'lives in your wallet app', 46, 268, 60, INK, { track: -1.5 }) +

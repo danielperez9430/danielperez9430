@@ -1,7 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="assets/banner-mobile-light.svg">
+    <source media="(max-width: 767px)" srcset="assets/banner-mobile-dark.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <img src="assets/banner-light.svg" alt="Daniel Pérez, Full Stack Developer. I build products, MCP servers and self-hosted tools." width="100%">
   </picture>
@@ -16,7 +15,7 @@
 ## ☕ What I'm building
 
 <p align="center">
-  <a href="https://tapbits.app/en"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/tapbits-mobile-dark.svg"><source media="(max-width: 767px)" srcset="assets/tapbits-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tapbits-dark.svg"><img src="assets/tapbits-light.svg" alt="TapBits: digital loyalty cards for small shops, in Apple Wallet and Google Wallet. Works with Claude, ChatGPT and Microsoft 365 Copilot." width="100%"></picture></a>
+  <a href="https://tapbits.app/en"><picture><source media="(max-width: 767px)" srcset="assets/tapbits-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tapbits-dark.svg"><img src="assets/tapbits-light.svg" alt="TapBits: digital loyalty cards for small shops, in Apple Wallet and Google Wallet. Works with Claude, ChatGPT and Microsoft 365 Copilot." width="100%"></picture></a>
 </p>
 
 ## 🛠️ Open source
