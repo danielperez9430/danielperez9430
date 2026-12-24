@@ -1,60 +1,72 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
+    <source media="(max-width: 767px)" srcset="assets/banner-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Daniel Pérez, Full Stack Developer. I build products, MCP servers and self-hosted tools." width="100%">
+  </picture>
+</p>
 
-# 👋 Hi, I'm Daniel Pérez
+👋 Hi, I'm Daniel, from Galicia, Spain.
 
-### Full-Stack Developer
+- 💼 By day, I build business software as a **Full Stack Developer**
+- 🧱 I founded [**Pepebits**](https://pepebits.com), where I ship my own products and open-source tools
+- 🎓 I'm also studying Multiplatform App Development at IES de Teis, in Vigo
 
-[![GitHub followers](https://img.shields.io/github/followers/danielperez9430?style=social)](https://github.com/danielperez9430)
+## ☕ What I'm building
 
-</div>
+<p align="center">
+  <a href="https://tapbits.app/en"><picture>
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/tapbits-mobile-dark.svg">
+    <source media="(max-width: 767px)" srcset="assets/tapbits-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tapbits-dark.svg">
+    <img src="assets/tapbits-light.svg" alt="TapBits: digital loyalty cards for small shops, in Apple Wallet and Google Wallet. Works with Claude, ChatGPT and Microsoft 365 Copilot." width="100%">
+  </picture></a>
+</p>
 
----
+## 🛠️ Open source
 
-## 🧑‍💻 About Me
+<p align="center">
+  <a href="https://github.com/Pepebits/outlook-mcp"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/outlook-mcp-dark.svg">
+    <img src="assets/outlook-mcp-light.svg" alt="outlook-mcp: your Outlook mailbox inside Claude, Codex and other AI tools" width="400">
+  </picture></a>
+  <a href="https://github.com/Pepebits/ghost-connector"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ghost-connector-dark.svg">
+    <img src="assets/ghost-connector-light.svg" alt="ghost-connector: AI editors that finish your Ghost drafts, you press publish" width="400">
+  </picture></a>
+  <a href="https://github.com/Pepebits/pocket-agents"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pocket-agents-dark.svg">
+    <img src="assets/pocket-agents-light.svg" alt="pocket-agents: coding agents on your own server, steered from your phone" width="400">
+  </picture></a>
+  <a href="https://github.com/Pepebits/multi-cdn"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/multi-cdn-dark.svg">
+    <img src="assets/multi-cdn-light.svg" alt="multi-cdn: keeps your sites online when Cloudflare IPs get blocked" width="400">
+  </picture></a>
+  <a href="https://github.com/Pepebits/replybits"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/replybits-dark.svg">
+    <img src="assets/replybits-light.svg" alt="ReplyBits: someone comments on Instagram, they get your link by message" width="400">
+  </picture></a>
+  <a href="https://github.com/Pepebits/search-builder"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/search-builder-dark.svg">
+    <img src="assets/search-builder-light.svg" alt="search-builder: headless search bars with filters, for Vue and React" width="400">
+  </picture></a>
+  <a href="https://github.com/danielperez9430/o2cloud-cli"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/o2cloud-cli-dark.svg">
+    <img src="assets/o2cloud-cli-light.svg" alt="o2cloud-cli: your O2 Cloud storage, from the terminal" width="400">
+  </picture></a>
+  <a href="https://github.com/danielperez9430/server-toolkit"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/server-toolkit-dark.svg">
+    <img src="assets/server-toolkit-light.svg" alt="server-toolkit: Bash scripts to set up and look after a VPS" width="400">
+  </picture></a>
+</p>
 
-Full-stack developer passionate about building clean, performant web applications. I enjoy turning ideas into polished products, from database design to pixel-perfect UIs. Currently diving deeper into the PHP and JavaScript ecosystems.
+More at [github.com/Pepebits](https://github.com/Pepebits).
 
-- 🔭 Building new personal projects
-- 🌱 Learning every day
-- 💡 I love working across the full stack — backend logic, APIs, and frontend experiences
-- 🎯 2026 goal: launch and ship more side projects
+## 🧰 What I work with
 
----
+`Vue.js` `TypeScript` `JavaScript` `Node.js` `Laravel` `PHP` `Tailwind CSS` `MCP` `Docker` `Git`
 
-## 🛠 Tech Stack
+## 📫 Say hi
 
-**Backend**
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Frontend**
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Tooling**
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📫 Let's Connect
-
-*Portfolio & contact links coming soon — stay tuned!*
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danielperez9430)
-
-</div>
-
----
-
-<div align="center">
-
-⭐️ *Built with coffee and curiosity*
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/danipf) · [tapbits.app](https://tapbits.app/en) · [pepebits.com](https://pepebits.com) · [tecnonucleous.com](https://tecnonucleous.com)
